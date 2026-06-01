@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\rahul.sain\\\\Downloads\\\\datasense-agent\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(pip --version)",
+      "Bash(npm --version)",
+      "Bash(git --version)",
+      "Bash(py --list)",
+      "Bash(py -0p)",
+      "Bash(ruff --version)",
+      "Bash(pre-commit --version)",
+      "Bash(streamlit --version)",
+      "Bash(uv --version)",
+      "Bash(pip show *)",
+      "Bash(pip index *)",
+      "Bash(.venv/Scripts/uv pip *)",
+      "Bash(uv pip *)",
+      "Bash(py *)",
+      "Bash(C:\\\\Users\\\\rahul.sain\\\\AppData\\\\Roaming\\\\uv\\\\python\\\\cpython-3.12.3-windows-x86_64-none\\\\python.exe *)",
+      "Bash(airflow/.venv-airflow/Scripts/pip install *)",
+      "Bash(.venv/Scripts/python *)",
+      "Bash(airflow/.venv-airflow/Scripts/airflow version *)",
+      "Bash(.venv/Scripts/pytest *)",
+      "Bash(airflow/.venv-airflow/Scripts/python *)"
+    ]
+  }
+}
