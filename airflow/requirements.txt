@@ -1,0 +1,4 @@
+# Install Airflow in an isolated virtual environment using official constraints.
+# Example:
+# pip install "apache-airflow==2.10.3" --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.10.3/constraints-3.11.txt"
+apache-airflow==2.10.3
